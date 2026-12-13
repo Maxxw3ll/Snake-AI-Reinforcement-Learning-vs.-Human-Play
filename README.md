@@ -1,9 +1,7 @@
-# Snake-AI-Reinforcement-Learning-vs.-Human-Play
 # Snake AI: Reinforcement Learning vs. Human Play
 
 High school research project on
-**Artificial Intelligence in Entertainment**, by **Màxim Peláez Peralta** and
-**Sergi Creus Clapers**, supervised by Gerard Gràcia Sala.
+**Artificial Intelligence in Entertainment**.
 
 **Research question:** how does an AI that learns to play Snake compare with a human player?
 
