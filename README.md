@@ -45,7 +45,6 @@ python human_snake.py          # play with the arrow keys
 
 pip install -r requirements.txt
 python agent.py                # watch the agent learn
-python agent.py --games 150 --no-render   # faster, text output only
 ```
 
 ## Project structure
